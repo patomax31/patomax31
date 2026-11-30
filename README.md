@@ -1,4 +1,3 @@
-![Profile view counter on GitHub](https://komarev.com/ghpvc/?username=patomax31)
 
 <h2 align="center">Hola Mundo</h2>
 <p align="center">
